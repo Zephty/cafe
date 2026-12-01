@@ -1,0 +1,460 @@
+/* ===== BASIC SETTINGS ===== */
+body {
+    margin: 0;
+    font-family: 'Raleway', sans-serif;
+    color: #222222;
+    background-color: #ffffff;
+}
+
+/* wrapper = keeps everything in the middle of the page */
+.wrapper {
+    width: 85%;
+    margin: 0 auto;
+}
+
+/* clear = tells the page "the floating stuff ends here" */
+.clear {
+    clear: both;
+}
+
+/* ===== MENU AT THE TOP ===== */
+.top-menu {
+    height: 76px;
+    background-color: #ffffff;
+}
+
+.logo {
+    float: left;
+    font-family: 'Oswald', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 76px;
+    color: #8b6b5e;
+}
+
+.menu-links {
+    float: right;
+    line-height: 76px;
+}
+
+.menu-links a {
+    margin-left: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #222222;
+    text-decoration: none;
+}
+
+/* ===== BIG PICTURE AT THE TOP ===== */
+.top-picture {
+    height: 650px;
+    background-color: #0b0b0b;
+    background-image: url(SAMPLES/banner-bg.jpg);
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: cover;
+}
+
+.top-words {
+    padding-top: 245px;
+}
+
+.top-words h1 {
+    margin: 0;
+    font-family: 'Oswald', sans-serif;
+    font-size: 62px;
+    font-weight: 700;
+}
+
+.tan {
+    color: #b58a5c;
+}
+
+.brown {
+    color: #8b6b5e;
+}
+
+.top-words p {
+    margin: 0 0 20px 0;
+    font-size: 13px;
+    color: #ffffff;
+}
+
+.dark-button {
+    display: inline-block;
+    padding: 13px 20px;
+    background-color: #3a2d29;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* ===== BANNERS (pictures with words on top) ===== */
+.row-space-big {
+    margin-top: 64px;
+}
+
+.row-space-small {
+    margin-top: 36px;
+}
+
+.banner {
+    float: left;
+    width: 48.5%;
+    height: 340px;
+    background-color: #2b2420;
+    background-size: cover;
+    background-position: center;
+}
+
+.banner-left {
+    margin-right: 3%;
+}
+
+.banner h2 {
+    margin: 102px 0 14px 60px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.25;
+    color: #ffffff;
+    text-shadow: 1px 1px 4px #000000;
+}
+
+.banner a {
+    margin-left: 60px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* ===== TITLES ===== */
+.title-box {
+    padding-top: 66px;
+    text-align: center;
+}
+
+.title-first {
+    padding-top: 100px;
+}
+
+.title-form {
+    padding-top: 100px;
+}
+
+.small-title {
+    margin: 0 0 4px 0;
+    font-size: 14px;
+    font-style: italic;
+    color: #b08455;
+}
+
+.white {
+    color: #ffffff;
+}
+
+.title-box h3 {
+    display: inline-block;
+    margin: 0;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #c19a6b;
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #222222;
+}
+
+/* ===== PRODUCTS ===== */
+.products {
+    margin-top: 28px;
+}
+
+.product {
+    float: left;
+    width: 24.25%;
+    margin-right: 1%;
+    margin-bottom: 20px;
+}
+
+.last {
+    margin-right: 0;
+}
+
+.product img {
+    display: block;
+    width: 100%;
+    height: 344px;
+    object-fit: cover;
+}
+
+.product h4 {
+    margin: 8px 0 3px 0;
+    font-family: 'Oswald', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.stars {
+    font-size: 11px;
+    color: #333333;
+}
+
+.price {
+    margin-top: 3px;
+    font-size: 13px;
+}
+
+/* ===== DISCOUNT BANNER ===== */
+.discount {
+    height: 232px;
+    padding-top: 108px;
+    margin-top: 64px;
+    text-align: center;
+    background-color: #1f2a1f;
+    background-size: cover;
+    background-position: center;
+}
+
+.discount .small-title {
+    margin: 0 0 8px 0;
+}
+
+.discount h2 {
+    margin: 0 0 22px 0;
+    font-family: 'Oswald', sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.grey-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #b6b6b6;
+    color: #000000;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    opacity: 0.7;
+}
+
+/* ===== RESERVATION FORM ===== */
+.form-space {
+    margin-top: 36px;
+    margin-bottom: 64px;
+}
+
+/* box-sizing makes the padding stay INSIDE the width. It is only used in the form. */
+.form-box {
+    float: left;
+    width: 49.3%;
+    height: 634px;
+    padding: 20px 30px;
+    box-sizing: border-box;
+    background-color: #f2f2f2;
+}
+
+.form-box-left {
+    margin-right: 1.4%;
+}
+
+.form-box label {
+    display: block;
+    margin: 14px 0 8px 0;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.form-box input[type="text"],
+.form-box input[type="date"],
+.form-box select {
+    display: block;
+    width: 100%;
+    height: 40px;
+    padding: 0 14px;
+    box-sizing: border-box;
+    border: 1px solid #e2e2e2;
+    background-color: #ffffff;
+    font-family: 'Raleway', sans-serif;
+    font-size: 12px;
+}
+
+.form-box textarea {
+    display: block;
+    width: 100%;
+    height: 176px;
+    box-sizing: border-box;
+    border: 1px solid #e2e2e2;
+    background-color: #ffffff;
+}
+
+.form-heading {
+    margin: 30px 0 3px 0;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.radio-line {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.payment-title {
+    margin: 26px 0 4px 0;
+    text-align: center;
+    font-family: 'Oswald', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.card-line {
+    text-align: center;
+}
+
+.card-line img {
+    height: 18px;
+}
+
+.accepted {
+    margin: 20px 0 0 0;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.agree {
+    margin-top: 14px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.send-button {
+    display: block;
+    width: 100%;
+    height: 42px;
+    margin-top: 11px;
+    border: none;
+    background-color: #c9a06c;
+    color: #222222;
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background-color: #1e1511;
+    background-image: url(SAMPLES/footer-img.jpg);
+    background-size: cover;
+    color: #ffffff;
+}
+
+.footer-top {
+    height: 230px;
+    padding-top: 56px;
+}
+
+.footer-column {
+    float: left;
+    width: 25%;
+}
+
+.footer h5 {
+    margin: 0 0 24px 0;
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* h5 with less space under it (contact column) */
+.footer h5.close {
+    margin-bottom: 5px;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 20px;
+}
+
+.footer table {
+    font-size: 12px;
+    border-collapse: collapse;
+}
+
+.footer td {
+    padding: 0 12px 0 0;
+    line-height: 20px;
+}
+
+.footer .center-cell {
+    text-align: center;
+}
+
+.tan-text {
+    color: #b08455;
+}
+
+.footer .second-heading {
+    margin-top: 33px;
+}
+
+.search-box {
+    width: 164px;
+    height: 40px;
+    padding: 0;
+    border: none;
+    vertical-align: top;
+}
+
+.search-button {
+    height: 40px;
+    padding: 0 12px;
+    border: none;
+    background-color: #c9a06c;
+    color: #222222;
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    vertical-align: top;
+}
+
+/* dark bar at the very bottom */
+.footer-bottom {
+    height: 72px;
+    line-height: 72px;
+    background-color: #150f0c;
+}
+
+.bottom-logo {
+    float: left;
+    width: 25%;
+    text-align: center;
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.bottom-icons {
+    float: left;
+    width: 50%;
+    text-align: center;
+}
+
+.bottom-icons img {
+    height: 22px;
+    margin: 0 2px;
+    vertical-align: middle;
+}
+
+.bottom-copy {
+    float: left;
+    width: 25%;
+    margin-left: -20px;
+    text-align: center;
+    font-size: 12px;
+}
